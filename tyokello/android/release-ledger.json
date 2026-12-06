@@ -1,0 +1,408 @@
+{
+  "current": {
+    "version": "0.8.48",
+    "versionCode": 88,
+    "sha256": "7f270e816ddef9325cd65b7d956587521bfe533bc44c21c186ca6c961916e861",
+    "download": "/android/latest.apk",
+    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+    "sourceCommit": "5d71622",
+    "scope": "Tuntitavoite-kortti: paljonko tänään vielä tarvitaan kuukauden tavoitteeseen, vapaat ja lomat huomioiden. Päivitykset haetaan jatkossa osoitteesta jamiheinonen-ux.github.io/jykewa-jakelu.",
+    "updateOrigin": "https://jamiheinonen-ux.github.io/jykewa-jakelu/tyokello"
+  },
+  "previous": {
+    "version": "0.8.47",
+    "versionCode": 86,
+    "sha256": "449def7123c578891ac4aecc3fa7432dfb62d061b855dc8e23ae683f0b5c49eb",
+    "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.47.apk",
+    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+    "sourceCommit": "57fc57bde48ce3d8a8db29c2bbc113fea43f2110",
+    "scope": "Readable rounded hour-and-minute labels for each day in the weekly report."
+  },
+  "rollback": {
+    "behaviorVersion": "0.8.47",
+    "versionCode": 89,
+    "sha256": "dc08614ff04e3528a312f93c6182c9e542c9dd026f36d8ae50dec396626e0038",
+    "download": "/android/rollback.apk",
+    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+    "sourceCommit": "haara claude/palautus-0.8.47-89",
+    "preservesPackageAndSigner": true,
+    "updateOrigin": "https://jamiheinonen-ux.github.io/jykewa-jakelu/tyokello"
+  },
+  "minimumNextVersionCode": 90,
+  "policy": "Keep source and signed APKs for every release. Rollback uses previous source with a higher versionCode; never uninstall or reset user data. Device upgrade/rollback acceptance remains required.",
+  "manualTest": {
+    "app": "tyokello",
+    "kind": "tyo-test",
+    "version": "0.8.33-test",
+    "versionCode": 56,
+    "sourceCommit": "be147295911802124884325307d57a8f760077d2",
+    "sha256": "bffee5bccf2607b048187f1f8248a158940623c69fca6fbf7be92e37d5ae539b",
+    "size": 477108,
+    "download": "https://talousapuri-jami.newcamel24.chatgpt.site/android/testi/Jykewa-Tyoajanseuranta-0.8.33-test.apk"
+  },
+  "manualTestRollback": {
+    "app": "tyokello",
+    "kind": "tyo-rollback",
+    "version": "0.8.32-palautus",
+    "versionCode": 57,
+    "sourceCommit": "cdce9844622886d1f547d85e3cc97a50336afb62",
+    "sha256": "0ae6f31773cff9ba0b0f3d5f5c98609b0c02f34e8642d2c802cee9099f6620a5",
+    "size": 477108,
+    "download": "https://talousapuri-jami.newcamel24.chatgpt.site/android/testi/Jykewa-Tyoajanseuranta-0.8.32-palautus.apk"
+  },
+  "manualTestPolicy": "Manual opt-in Android UI test only; do not update normal latest metadata. Rollback uses previous production source, original signer and higher versionCode. Physical installation and UI acceptance remain open.",
+  "deviceAcceptance": "0.8.48: Tuntitavoite tarkistettu selaimessa 320/390 px. Fyysinen päivitys- ja palautuskoe avoin.",
+  "history": [
+    {
+      "current": {
+        "version": "0.8.47",
+        "versionCode": 86,
+        "sha256": "449def7123c578891ac4aecc3fa7432dfb62d061b855dc8e23ae683f0b5c49eb",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "57fc57bde48ce3d8a8db29c2bbc113fea43f2110",
+        "scope": "Readable rounded hour-and-minute labels for each day in the weekly report."
+      },
+      "previous": {
+        "version": "0.8.46",
+        "versionCode": 84,
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.46.apk",
+        "sha256": "06d47315298831a12071ead09d10e591f3bb8b6b785be81baa7729e8aa97e383",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "42f1cac25ef0b5d6e496a2720d2fea97e2d28404",
+        "scope": "Billing periods show invoice dates and filter time entries that need review."
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.46",
+        "versionCode": 87,
+        "sha256": "55b5ca2bce132aed6e6827b33445a64053cbaf3464d3ef54abf5a05b1038634f",
+        "download": "/android/rollback.apk",
+        "sourceCommit": "ee3899abc1d75756994e940236e353575e27e7f0",
+        "preservesPackageAndSigner": true
+      }
+    },
+    {
+      "current": {
+        "version": "0.8.46",
+        "versionCode": 84,
+        "download": "/android/latest.apk",
+        "sha256": "06d47315298831a12071ead09d10e591f3bb8b6b785be81baa7729e8aa97e383",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "42f1cac25ef0b5d6e496a2720d2fea97e2d28404",
+        "scope": "Billing periods show invoice dates and filter time entries that need review."
+      },
+      "previous": {
+        "version": "0.8.45",
+        "versionCode": 82,
+        "sha256": "5cb547724db9b67f233022425f6dd9a4aef240881e76a8c1bc5557d0792c135e",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.45.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "abfdfe5be6aaadeb48adffdf7d791d2ce814732a",
+        "scope": "Billing period, synchronized entry statuses, locked changes, shared PDF, and update checks."
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.45",
+        "versionCode": 85,
+        "download": "/android/rollback.apk",
+        "sha256": "69c704c6ac765b5025cd957c1aaf7c5b36bcfc6e6e5556d590b9e31d6377673f",
+        "sourceCommit": "8c49733b2963faa50ab0038e83cca40957449dee",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 86
+    },
+    {
+      "current": {
+        "version": "0.8.45",
+        "versionCode": 82,
+        "sha256": "5cb547724db9b67f233022425f6dd9a4aef240881e76a8c1bc5557d0792c135e",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "abfdfe5be6aaadeb48adffdf7d791d2ce814732a",
+        "scope": "Billing period, synchronized entry statuses, locked changes, shared PDF, and update checks."
+      },
+      "previous": {
+        "version": "0.8.44",
+        "versionCode": 80,
+        "sha256": "fd6fd63f2ceae8ee4badc922276aff460bbcde66c4f3669068cc2c37831262f4",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.44.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "43f6650801a11bd5f2a3b403f04956faa688b0d3",
+        "scope": "Scale weekly report bars to recorded minutes and display each day’s duration."
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.44",
+        "versionCode": 83,
+        "sha256": "bebd532a506d387c9dcb77828d808d136faebbf2ef18c5e1d09e265dc78207f7",
+        "download": "/android/rollback.apk",
+        "sourceCommit": "4be9dbbe7f724b7ccea44b6cc30ff0c0ea7a3611",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 84
+    },
+    {
+      "previous": {
+        "version": "0.8.43",
+        "versionCode": 78,
+        "sha256": "dd642e844ae7ee29054b763912dff48c7912f37dfd2eb5982ad26228f30db5ad",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.43.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "dec2be832db08b0aed9ba99864c7336c8e93d8eb",
+        "scope": "Pehmeä tumma Android appearance. Local Nunito and presentational changes. No storage migration."
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.43",
+        "versionCode": 81,
+        "download": "/android/rollback.apk",
+        "sha256": "897fa3a3cd4adbd5dffb9661351d7bc5efc5f920efc67e331f953d50e2fec71c",
+        "sourceCommit": "4b3ab420a01ed22ec12f158c958ebaa7906802fe",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 82,
+      "current": {
+        "version": "0.8.44",
+        "versionCode": 80,
+        "sha256": "fd6fd63f2ceae8ee4badc922276aff460bbcde66c4f3669068cc2c37831262f4",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.44.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "43f6650801a11bd5f2a3b403f04956faa688b0d3",
+        "scope": "Scale weekly report bars to recorded minutes and display each day’s duration."
+      }
+    },
+    {
+      "previous": {
+        "version": "0.8.42",
+        "versionCode": 76,
+        "sha256": "0c84838ceae0dbaea616150ca9a768ac2ffeb1470669f6d190dd4b86208a3c5f",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.42.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "New UI for clock and projects. Only six bundled UI files change. Native bytecode is identical to 0.8.41.",
+        "sourceCommit": "b0abb266678d8fb165a8ed1ce89277d173a68f1e"
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.42",
+        "versionCode": 79,
+        "download": "/android/rollback.apk",
+        "sha256": "a2d46f6a5acdba64e36b2fc6a2859b0dab0b77e1024640d4d56be412c1416383",
+        "sourceCommit": "594ec1098a363764b4325f86581fe24219e23dfc",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 80,
+      "current": {
+        "version": "0.8.43",
+        "versionCode": 78,
+        "sha256": "dd642e844ae7ee29054b763912dff48c7912f37dfd2eb5982ad26228f30db5ad",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.43.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "dec2be832db08b0aed9ba99864c7336c8e93d8eb",
+        "scope": "Pehmeä tumma Android appearance. Local Nunito and presentational changes. No storage migration."
+      }
+    },
+    {
+      "current": {
+        "version": "0.8.42",
+        "versionCode": 76,
+        "sha256": "0c84838ceae0dbaea616150ca9a768ac2ffeb1470669f6d190dd4b86208a3c5f",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "New UI for clock and projects. Only six bundled UI files change. Native bytecode is identical to 0.8.41.",
+        "sourceCommit": "b0abb266678d8fb165a8ed1ce89277d173a68f1e"
+      },
+      "previous": {
+        "version": "0.8.41",
+        "versionCode": 74,
+        "sha256": "46267405a22b285fc20c84a1fea12355d54a7d413211637659c0c980e18f7927",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.41.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "Group work tasks by date in statement screen and PDF while preserving underlying entries and prices.",
+        "sourceCommit": "a669a431f776de6cdd50447cc6419c569260527f"
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.41",
+        "versionCode": 77,
+        "download": "/android/rollback.apk",
+        "sha256": "83c092f2d2867178417bec45312f54ab8a1b24b4f7838196f7c3296ab89ddeb9",
+        "sourceCommit": "a669a431f776de6cdd50447cc6419c569260527f",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 78
+    },
+    {
+      "current": {
+        "version": "0.8.41",
+        "versionCode": 74,
+        "sha256": "46267405a22b285fc20c84a1fea12355d54a7d413211637659c0c980e18f7927",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "Group work tasks by date in statement screen and PDF while preserving underlying entries and prices."
+      },
+      "previous": {
+        "version": "0.8.40",
+        "versionCode": 72,
+        "sha256": "fe98f126ce2584958e3fb9f4eed050a2a327f18450d8dd4b4d403c236d9740a9",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.40.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "Keep the agreed roofing phases distinct in task selection and summaries. Preserve entry edits when sync refreshes the same entry and detect conflicting changes.",
+        "sourceCommit": "adc56390babcfbb7b7ea6d650d771c0e43e7ce84"
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.40",
+        "versionCode": 75,
+        "download": "/android/rollback.apk",
+        "sha256": "fee18e0fd4fec8c43ab01f82fa1b2fb41ea6a234cfda233cb5e64521fbd99a7b",
+        "sourceCommit": "adc56390babcfbb7b7ea6d650d771c0e43e7ce84",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 76
+    },
+    {
+      "current": {
+        "version": "0.8.35",
+        "versionCode": 62,
+        "sha256": "997f3b9388f9bdd276dc668eb08d4936b29e9ce2947e98298cdfe6fe61c988fa",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "behaviorSourceCommit": "93a15b9",
+        "scope": "Copper work rows: full-width title and duration below at large text; no work data logic changes"
+      },
+      "previous": {
+        "version": "0.8.34",
+        "versionCode": 60,
+        "sha256": "e4b4c75756be90a9b3be8b844eb394d1229e342e180142ac9634731b54bd45f8",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.34.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "behaviorSourceCommit": "494ef2c28b436e11d1da36ac9729f8bdf4a71c1d",
+        "scope": "Reviewed copper HTML/JS UI in existing Android WebView",
+        "sourceCommit": "a8c954c0bdf9665b980bdbf4e78abfbffa428d6c"
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.34",
+        "versionCode": 63,
+        "sha256": "154a35f2e8c1ffd60d68d19a0df03f872a1de1a343634de66ea8383d16297eda",
+        "download": "/android/rollback.apk",
+        "sourceCommit": "a8c954c0bdf9665b980bdbf4e78abfbffa428d6c",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 64
+    },
+    {
+      "current": {
+        "version": "0.8.36",
+        "versionCode": 64,
+        "sha256": "6cab484a3380797dbbc6e7f4bd72683f75f20d8725efc42628de91f437b36d41",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "Visible Muokkaa action on home work rows, existing editor and guards unchanged"
+      },
+      "previous": {
+        "version": "0.8.35",
+        "versionCode": 62,
+        "sha256": "997f3b9388f9bdd276dc668eb08d4936b29e9ce2947e98298cdfe6fe61c988fa",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.35.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "behaviorSourceCommit": "93a15b9",
+        "scope": "Copper work rows: full-width title and duration below at large text; no work data logic changes",
+        "sourceCommit": "d63bbcc28ceca900d56e9cd4c4d9798eeeb098cd"
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.35",
+        "versionCode": 65,
+        "sha256": "ba7b744b5bc9f8c88d0c9c199a7f060bbb3f8265e0ba98da22770286200ae31c",
+        "download": "/android/rollback.apk",
+        "sourceCommit": "d63bbcc28ceca900d56e9cd4c4d9798eeeb098cd",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 66
+    },
+    {
+      "current": {
+        "version": "0.8.37",
+        "versionCode": 66,
+        "sha256": "4c526e11b95673459f61ffdae9c2897dc480305752f52578cad2d9fa1fae39c4",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "behaviorSourceCommit": "b2b9114e0ab6d90fda5389850b123341ce1d075c",
+        "scope": "Home screen approved by user from actual frontend screenshot; same handlers/data guards"
+      },
+      "previous": {
+        "version": "0.8.36",
+        "versionCode": 64,
+        "sha256": "6cab484a3380797dbbc6e7f4bd72683f75f20d8725efc42628de91f437b36d41",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.36.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "Visible Muokkaa action on home work rows, existing editor and guards unchanged",
+        "sourceCommit": "82731409d9b06eb10ddf215ca987944ab3041725"
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.36",
+        "versionCode": 67,
+        "sha256": "87a2b0e6d09a1c682bc7b0056bdf543f354b679fb1e4163487a99dcd756d2ec3",
+        "download": "/android/rollback.apk",
+        "sourceCommit": "82731409d9b06eb10ddf215ca987944ab3041725",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 68
+    },
+    {
+      "current": {
+        "version": "0.8.38",
+        "versionCode": 68,
+        "sha256": "053610cf335e2d416cfdd2da20ebc4a5c5996e729ea705ea4ef5130b68d527d2",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "Drive OCR, review and save a material row. Existing project and Drive authorization required."
+      },
+      "previous": {
+        "version": "0.8.37",
+        "versionCode": 66,
+        "sha256": "4c526e11b95673459f61ffdae9c2897dc480305752f52578cad2d9fa1fae39c4",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.37.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "behaviorSourceCommit": "b2b9114e0ab6d90fda5389850b123341ce1d075c",
+        "scope": "Home screen approved by user from actual frontend screenshot; same handlers/data guards",
+        "sourceCommit": "a58129dd9e05886d7a6d0d86d174d2b674470a4a"
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.37",
+        "versionCode": 69,
+        "sha256": "9429b9b38cef1299f98e844b7c9215e89abaef0415b9d472cb8878e90ad2a500",
+        "download": "/android/rollback.apk",
+        "sourceCommit": "a58129dd9e05886d7a6d0d86d174d2b674470a4a",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 70
+    },
+    {
+      "current": {
+        "version": "0.8.39",
+        "versionCode": 70,
+        "sha256": "59dde8cc4e62efe51629c9a5479bb3f3a54006edc287eb797ac353c2e63d06c4",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "Group agreed work-phase names in selection and summaries while preserving original work entries."
+      },
+      "previous": {
+        "version": "0.8.38",
+        "versionCode": 68,
+        "sha256": "053610cf335e2d416cfdd2da20ebc4a5c5996e729ea705ea4ef5130b68d527d2",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.38.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "scope": "Drive OCR, review and save a material row. Existing project and Drive authorization required.",
+        "sourceCommit": "821bc781fb6655b5bf250d1a3f441533cf2fda92"
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.38",
+        "versionCode": 71,
+        "sha256": "0c5a8c98c7a26db1cd96f11e9484d556564b5e4dc447cb2de85458aefca09ac4",
+        "download": "/android/rollback.apk",
+        "sourceCommit": "821bc781fb6655b5bf250d1a3f441533cf2fda92",
+        "preservesPackageAndSigner": true
+      },
+      "minimumNextVersionCode": 72
+    }
+  ],
+  "distribution": {
+    "transition": "0.8.48 (88) julkaistaan kerran vanhan Sites-syötteen kautta; 0.8.48 ja palautus 89 hakevat päivitykset osoitteesta https://jamiheinonen-ux.github.io/jykewa-jakelu/tyokello/android/release.json.",
+    "sites": "https://jykewa-tyokello-proto.newcamel24.chatgpt.site/android",
+    "githubPages": "https://jamiheinonen-ux.github.io/jykewa-jakelu/tyokello/android/"
+  }
+}
