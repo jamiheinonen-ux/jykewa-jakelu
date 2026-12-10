@@ -1,34 +1,27 @@
 {
   "current": {
+    "version": "0.8.50",
+    "versionCode": 92,
+    "sha256": "eaf67d53648bf5b53ae6a0ad921963e96e76ce64ec96ba3fdad9de5ed162850d",
+    "download": "/android/latest.apk",
+    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+    "sourceCommit": "1506f2b+kohdetasmays",
+    "scope": "Kirjauksen kohteen vaihto synkronoituu aina; palvelimen ohittamat kohdemuutokset lähetetään uudelleen automaattisesti; uusi kohde ei vaihdu aktiiviseksi"
+  },
+  "previous": {
     "version": "0.8.49",
     "versionCode": 90,
     "sha256": "5442028d90a45e05476aaa7fbd7ea7b54a07852d5e79c62ae7eca4d94d41e07b",
-    "download": "/android/latest.apk",
+    "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.49.apk",
     "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
     "sourceCommit": "cfcda568d3bbb53816956247b88d2f076cef429b",
     "scope": "Pelkät tunnit oletuksena, tauot vähennetään ja useita työtehtäviä voi tallentaa kerralla.",
     "updateOrigin": "https://jamiheinonen-ux.github.io/jykewa-jakelu/tyokello"
   },
-  "previous": {
-    "version": "0.8.48",
-    "versionCode": 88,
-    "sha256": "7f270e816ddef9325cd65b7d956587521bfe533bc44c21c186ca6c961916e861",
-    "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.48.apk",
-    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
-    "sourceCommit": "5d71622",
-    "scope": "Tuntitavoite-kortti: paljonko tänään vielä tarvitaan kuukauden tavoitteeseen, vapaat ja lomat huomioiden. Päivitykset haetaan jatkossa osoitteesta jamiheinonen-ux.github.io/jykewa-jakelu.",
-    "updateOrigin": "https://jamiheinonen-ux.github.io/jykewa-jakelu/tyokello"
-  },
   "rollback": {
-    "behaviorVersion": "0.8.48",
-    "versionCode": 91,
-    "sha256": "621fd2c1fa1b998ce83e79c8c12bc6c0417d8a7bbf52efcc2f81719dbe6042a7",
-    "download": "/android/rollback.apk",
-    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
-    "sourceCommit": "5d71622",
-    "method": "Edellisen julkaistun APK:n versionCode korotettu, sovellussisältö varmennettu samaksi ja paketti allekirjoitettu uudelleen."
+    "note": "Ei palautuspakettia versiolle 0.8.50: kokoa edellisestä lähteestä suuremmalla versionCodella."
   },
-  "minimumNextVersionCode": 92,
+  "minimumNextVersionCode": 93,
   "policy": "Keep source and signed APKs for every release. Rollback uses previous source with a higher versionCode; never uninstall or reset user data. Device upgrade/rollback acceptance remains required.",
   "manualTest": {
     "app": "tyokello",
@@ -53,6 +46,37 @@
   "manualTestPolicy": "Manual opt-in Android UI test only; do not update normal latest metadata. Rollback uses previous production source, original signer and higher versionCode. Physical installation and UI acceptance remain open.",
   "deviceAcceptance": "0.8.48: Tuntitavoite tarkistettu selaimessa 320/390 px. Fyysinen päivitys- ja palautuskoe avoin.",
   "history": [
+    {
+      "current": {
+        "version": "0.8.49",
+        "versionCode": 90,
+        "sha256": "5442028d90a45e05476aaa7fbd7ea7b54a07852d5e79c62ae7eca4d94d41e07b",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "cfcda568d3bbb53816956247b88d2f076cef429b",
+        "scope": "Pelkät tunnit oletuksena, tauot vähennetään ja useita työtehtäviä voi tallentaa kerralla.",
+        "updateOrigin": "https://jamiheinonen-ux.github.io/jykewa-jakelu/tyokello"
+      },
+      "previous": {
+        "version": "0.8.48",
+        "versionCode": 88,
+        "sha256": "7f270e816ddef9325cd65b7d956587521bfe533bc44c21c186ca6c961916e861",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.48.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "5d71622",
+        "scope": "Tuntitavoite-kortti: paljonko tänään vielä tarvitaan kuukauden tavoitteeseen, vapaat ja lomat huomioiden. Päivitykset haetaan jatkossa osoitteesta jamiheinonen-ux.github.io/jykewa-jakelu.",
+        "updateOrigin": "https://jamiheinonen-ux.github.io/jykewa-jakelu/tyokello"
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.48",
+        "versionCode": 91,
+        "sha256": "621fd2c1fa1b998ce83e79c8c12bc6c0417d8a7bbf52efcc2f81719dbe6042a7",
+        "download": "/android/rollback.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "5d71622",
+        "method": "Edellisen julkaistun APK:n versionCode korotettu, sovellussisältö varmennettu samaksi ja paketti allekirjoitettu uudelleen."
+      }
+    },
     {
       "current": {
         "version": "0.8.48",
