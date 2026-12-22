@@ -1,26 +1,26 @@
 {
   "current": {
+    "version": "0.8.52",
+    "versionCode": 94,
+    "sha256": "047b49efe6ea21bc461d058a67b3eeced25d7238c7cb957b5139336ed963bce9",
+    "download": "/android/latest.apk",
+    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+    "sourceCommit": "ec427c0",
+    "scope": "Kohteen vaihto tallentuu ennen kuin kellon voi käynnistää; Play ei käytä edellistä kohdetta"
+  },
+  "previous": {
     "version": "0.8.51",
     "versionCode": 93,
     "sha256": "94a2a23cce7c7d0a1d764d6d6efccdf3e0de62bed97cc17171403e737d2afc48",
-    "download": "/android/latest.apk",
+    "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.51.apk",
     "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
     "sourceCommit": "e2422d1",
     "scope": "Omat kohteet päivittyvät omaan, vain omistajalle näkyvään kulunseurantaan; yhteiset kohteet näkyvät tekijöilleen"
   },
-  "previous": {
-    "version": "0.8.50",
-    "versionCode": 92,
-    "sha256": "eaf67d53648bf5b53ae6a0ad921963e96e76ce64ec96ba3fdad9de5ed162850d",
-    "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.50.apk",
-    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
-    "sourceCommit": "1506f2b+kohdetasmays",
-    "scope": "Kirjauksen kohteen vaihto synkronoituu aina; palvelimen ohittamat kohdemuutokset lähetetään uudelleen automaattisesti; uusi kohde ei vaihdu aktiiviseksi"
-  },
   "rollback": {
-    "note": "Ei palautuspakettia versiolle 0.8.51: kokoa edellisestä lähteestä suuremmalla versionCodella."
+    "note": "Ei palautuspakettia versiolle 0.8.52: kokoa edellisestä lähteestä suuremmalla versionCodella."
   },
-  "minimumNextVersionCode": 94,
+  "minimumNextVersionCode": 95,
   "policy": "Keep source and signed APKs for every release. Rollback uses previous source with a higher versionCode; never uninstall or reset user data. Device upgrade/rollback acceptance remains required.",
   "manualTest": {
     "app": "tyokello",
@@ -45,6 +45,29 @@
   "manualTestPolicy": "Manual opt-in Android UI test only; do not update normal latest metadata. Rollback uses previous production source, original signer and higher versionCode. Physical installation and UI acceptance remain open.",
   "deviceAcceptance": "0.8.48: Tuntitavoite tarkistettu selaimessa 320/390 px. Fyysinen päivitys- ja palautuskoe avoin.",
   "history": [
+    {
+      "current": {
+        "version": "0.8.51",
+        "versionCode": 93,
+        "sha256": "94a2a23cce7c7d0a1d764d6d6efccdf3e0de62bed97cc17171403e737d2afc48",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "e2422d1",
+        "scope": "Omat kohteet päivittyvät omaan, vain omistajalle näkyvään kulunseurantaan; yhteiset kohteet näkyvät tekijöilleen"
+      },
+      "previous": {
+        "version": "0.8.50",
+        "versionCode": 92,
+        "sha256": "eaf67d53648bf5b53ae6a0ad921963e96e76ce64ec96ba3fdad9de5ed162850d",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.50.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "1506f2b+kohdetasmays",
+        "scope": "Kirjauksen kohteen vaihto synkronoituu aina; palvelimen ohittamat kohdemuutokset lähetetään uudelleen automaattisesti; uusi kohde ei vaihdu aktiiviseksi"
+      },
+      "rollback": {
+        "note": "Ei palautuspakettia versiolle 0.8.51: kokoa edellisestä lähteestä suuremmalla versionCodella."
+      }
+    },
     {
       "current": {
         "version": "0.8.50",
