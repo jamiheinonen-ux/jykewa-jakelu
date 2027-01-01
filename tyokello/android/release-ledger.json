@@ -1,35 +1,38 @@
 {
   "current": {
+    "version": "0.8.58",
+    "versionCode": 100,
+    "sha256": "aa631bd8f75dc633dd66e968706f3558c52b7e1367eb30585d9d7959b4cc77fe",
+    "download": "/android/latest.apk",
+    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+    "sourceCommit": "646316871ec8e254989fbb3ee0a8569a5562fc89",
+    "scope": "APK-asennettavuus korjattu. V213 käyttöliittymä ja alkuperäiset 96:n muut sisältötiedostot säilyvät. Kaikki 33 ZIP compression methodit vastaavat 96:ta; resources.arsc STORED, kaikki STORED-tiedostot 4-byte aligned.",
+    "method": "AAPT2 manifest 100, V213 saved-reports d045d4d0…; muut 31/31 APK-entries bittitarkasti samat kuin 96; virallinen paikallinen signing ja resurssien method/alignment guard ennen/jälkeen."
+  },
+  "previous": {
     "version": "0.8.56",
     "versionCode": 98,
     "sha256": "e7e80169a27f116d11161702996b751dcd61f46dfe94aa37935b9bebc7b55e35",
-    "download": "/android/latest.apk",
+    "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.56.apk",
     "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
     "sourceCommit": "4be28be34e98edee3d7df4ad719e8bb97420bf85",
-    "scope": "Työkellon omat työaikakirjaukset näkyvät myös aiemmilta jaksoilta ja yhteysvirheessä. Erittely, turvallinen varaus ja päiväsumma. Vain app/saved-reports.js ja manifestin versio vaihtuvat alkuperäisestä 96:sta."
-  },
-  "previous": {
-    "version": "0.8.54",
-    "versionCode": 96,
-    "sha256": "c54502108fdb1d1dfc33f8ab2b70b40ce6d7f2ced543027d15e185b84a7dd251",
-    "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.54.apk",
-    "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
-    "sourceCommit": "75fe3264fb388e480f939899e30972e0a6961f55",
-    "scope": "Työvaiheiden alkamis- ja päättymisajat sekä tauko/jatka-vaiheen korjaus; alkuperäiset kirjaukset ja arkistot säilyvät."
+    "scope": "Työkellon omat työaikakirjaukset näkyvät myös aiemmilta jaksoilta ja yhteysvirheessä. Erittely, turvallinen varaus ja päiväsumma. Vain app/saved-reports.js ja manifestin versio vaihtuvat alkuperäisestä 96:sta.",
+    "method": "31/31 muut sisältötiedostoa bittitarkasti samat kuin virallinen 96; vain V213 saved-reports.js ja manifestin versionName/Code vaihdettu. CI 53157641963 PASS; asennuspaketti allekirjoitettu paikallisesti virallisella avaimella.",
+    "installation": "INVALID: resources.arsc compressed, Android 11+ targetSdk30+ install failure; do not install"
   },
   "rollback": {
     "behaviorVersion": "0.8.54",
-    "version": "0.8.57",
-    "versionCode": 99,
-    "sha256": "b526b5208597bb2295aec8849374621c3d394171b4e1dcbdaf075ae7c2055523",
+    "version": "0.8.59",
+    "versionCode": 101,
+    "sha256": "4da9b577bead9343b88d9994b2d271568b2841eb1ba8601ce43fd69b834e47d2",
     "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
     "sourceCommit": "f5587022df6456383481d30ba2ef1d3f5c59021f",
-    "method": "Virallisen edeltäjän 32/32 muuta sisältötiedostoa bittitarkasti samat; vain manifestin versionName ja versionCode vaihdettu.",
+    "method": "32/32 muuta sisältöä ja kaikki ZIP compression methodit identtiset virallisen 96:n kanssa. Vain manifestin versionName/Code vaihdettu. resources.arsc STORED, kaikki STORED-tiedostot 4-byte aligned.",
     "preservesPackageAndSigner": true,
     "distribution": "private",
-    "note": "Tarkistettu palautuspaketti on yksityinen; älä asenna aiempaa code97-pakettia code98:n päälle."
+    "note": "Tarkistettu palautuspaketti on yksityinen; älä asenna virheellistä code99-pakettia."
   },
-  "minimumNextVersionCode": 100,
+  "minimumNextVersionCode": 102,
   "policy": "Keep source and signed APKs for every release. Rollback uses previous source with a higher versionCode; never uninstall or reset user data. Device upgrade/rollback acceptance remains required.",
   "manualTest": {
     "app": "tyokello",
@@ -54,6 +57,40 @@
   "manualTestPolicy": "Manual opt-in Android UI test only; do not update normal latest metadata. Rollback uses previous production source, original signer and higher versionCode. Physical installation and UI acceptance remain open.",
   "deviceAcceptance": "0.8.54 (96): lähde- ja allekirjoitusvarmennus läpäisty; fyysinen päivitys- ja palautuskoe avoin.",
   "history": [
+    {
+      "current": {
+        "version": "0.8.56",
+        "versionCode": 98,
+        "sha256": "e7e80169a27f116d11161702996b751dcd61f46dfe94aa37935b9bebc7b55e35",
+        "download": "/android/latest.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "4be28be34e98edee3d7df4ad719e8bb97420bf85",
+        "scope": "Työkellon omat työaikakirjaukset näkyvät myös aiemmilta jaksoilta ja yhteysvirheessä. Erittely, turvallinen varaus ja päiväsumma. Vain app/saved-reports.js ja manifestin versio vaihtuvat alkuperäisestä 96:sta.",
+        "installation": "INVALID: resources.arsc compressed; do not install"
+      },
+      "previous": {
+        "version": "0.8.54",
+        "versionCode": 96,
+        "sha256": "c54502108fdb1d1dfc33f8ab2b70b40ce6d7f2ced543027d15e185b84a7dd251",
+        "download": "/android/history/Jykewa-Tyoajanseuranta-0.8.54.apk",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "75fe3264fb388e480f939899e30972e0a6961f55",
+        "scope": "Työvaiheiden alkamis- ja päättymisajat sekä tauko/jatka-vaiheen korjaus; alkuperäiset kirjaukset ja arkistot säilyvät."
+      },
+      "rollback": {
+        "behaviorVersion": "0.8.54",
+        "version": "0.8.57",
+        "versionCode": 99,
+        "sha256": "b526b5208597bb2295aec8849374621c3d394171b4e1dcbdaf075ae7c2055523",
+        "signerSha256": "73fd01cd774462a55de58ba2a2960d22a69a26b5911837f25e8a814ed5496f45",
+        "sourceCommit": "f5587022df6456383481d30ba2ef1d3f5c59021f",
+        "method": "Virallisen edeltäjän 32/32 muuta sisältötiedostoa bittitarkasti samat; vain manifestin versionName ja versionCode vaihdettu.",
+        "preservesPackageAndSigner": true,
+        "distribution": "private",
+        "note": "Tarkistettu palautuspaketti on yksityinen; älä asenna aiempaa code97-pakettia code98:n päälle.",
+        "installation": "INVALID: resources.arsc compressed; replaced by 101"
+      }
+    },
     {
       "current": {
         "version": "0.8.54",
